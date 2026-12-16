@@ -1,2 +1,2 @@
-Set-Location $PSScriptRoot
-python src/main.py
+& "$PSScriptRoot\run.bat"
+exit $LASTEXITCODE
