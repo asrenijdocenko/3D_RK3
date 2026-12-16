@@ -1,0 +1,20 @@
+newmtl glass
+Kd 0.10000 0.30000 0.38000
+
+newmtl bone
+Kd 0.94000 0.94000 0.90000
+
+newmtl fldkdkgrey
+Kd 0.35000 0.38000 0.40000
+
+newmtl redbrick
+Kd 0.78000 0.23000 0.16000
+
+newmtl black
+Kd 0.08000 0.11000 0.14000
+
+newmtl brass
+Kd 0.56000 0.42000 0.25000
+
+newmtl dkdkgrey
+Kd 0.22000 0.25000 0.28000

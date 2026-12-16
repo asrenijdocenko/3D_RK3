@@ -1,0 +1,29 @@
+newmtl grass
+Kd 0.47000 0.56000 0.41000
+
+newmtl hill
+Kd 0.43000 0.52000 0.38000
+
+newmtl runway
+Kd 0.29000 0.32000 0.33000
+
+newmtl apron
+Kd 0.48000 0.51000 0.50000
+
+newmtl white
+Kd 0.88000 0.89000 0.84000
+
+newmtl wall
+Kd 0.73000 0.75000 0.70000
+
+newmtl roof
+Kd 0.40000 0.48000 0.51000
+
+newmtl door
+Kd 0.46000 0.51000 0.49000
+
+newmtl glass
+Kd 0.29000 0.45000 0.55000
+
+newmtl frame
+Kd 0.62000 0.66000 0.64000
